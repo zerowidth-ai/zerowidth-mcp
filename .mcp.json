@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zerowidth": {
+      "type": "http",
+      "url": "https://mcp.zerowidth.ai/mcp"
+    }
+  }
+}

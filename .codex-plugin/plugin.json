@@ -1,0 +1,48 @@
+{
+  "name": "zerowidth",
+  "version": "1.2.0",
+  "description": "Your team's decisions, and whether they worked. Ask what was decided before, record new choices as they are made, and see how each one turned out.",
+  "author": {
+    "name": "ZeroWidth, LLC",
+    "url": "https://zerowidth.ai"
+  },
+  "homepage": "https://zerowidth.ai",
+  "license": "MIT",
+  "keywords": [
+    "decisions",
+    "team",
+    "memory",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ZeroWidth",
+    "shortDescription": "Decisions tied to your numbers",
+    "longDescription": "ZeroWidth ties your team's decisions to the numbers you care about. Each decision is kept with the reason and the result the team expected, and ZeroWidth matches the decision to the metrics your team already tracks, such as revenue, renewals or response times. Over time you see which decisions moved those numbers and which didn't.\n\nEveryone on your team works in the AI tool they prefer, and every tool connects to the same ZeroWidth. Each decision made in any of those tools lands in one shared place, so what your team knows keeps growing instead of staying scattered across separate chats.\n\nZeroWidth also remembers how your team's work fits together: who owns what, what depends on what, and which questions are still open.\n\nIn ChatGPT, that shared knowledge comes into the work. Before a choice, ChatGPT shows what your team tried before, in any tool, and what happened to the numbers. At the start of a task, ChatGPT shows who owns the work and what is undecided. When your team agrees on something, ChatGPT records the decision, and ZeroWidth links the decision to the metrics that should move.\n\nYour team sees every decision and how the numbers moved in the ZeroWidth console. Each person signs in as themselves and picks which team to connect. Only people on a team can see that team's decisions.",
+    "developerName": "ZeroWidth, LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Check what the team decided before and how it went",
+      "Get the owners, links and open questions around a task",
+      "Record a decision the team agreed to",
+      "See which decisions moved the team's numbers",
+      "Answer the questions the team's decisions leave open"
+    ],
+    "websiteURL": "https://zerowidth.ai",
+    "supportURL": "https://zerowidth.ai/support",
+    "privacyPolicyURL": "https://zerowidth.ai/privacy",
+    "termsOfServiceURL": "https://zerowidth.ai/terms",
+    "defaultPrompt": [
+      "Have we decided anything about pricing before? Check ZeroWidth.",
+      "Before I start on this change to how seats are counted, what does ZeroWidth know about it?",
+      "We've decided to ship the beta to ten design partners first, so we learn before we scale. Report that to ZeroWidth."
+    ],
+    "brandColor": "#0D0D0F",
+    "brandColorDark": "#F1F1F4",
+    "composerIcon": "./assets/icon.png",
+    "composerIconDark": "./assets/icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  }
+}

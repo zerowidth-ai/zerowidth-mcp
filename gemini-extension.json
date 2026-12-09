@@ -1,0 +1,10 @@
+{
+  "name": "zerowidth",
+  "version": "1.2.0",
+  "description": "Keeps every decision you make with AI, proves what each was worth, and puts the result to work.",
+  "mcpServers": {
+    "zerowidth": {
+      "httpUrl": "https://mcp.zerowidth.ai/mcp"
+    }
+  }
+}

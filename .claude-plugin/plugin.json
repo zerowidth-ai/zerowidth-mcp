@@ -1,0 +1,17 @@
+{
+  "name": "zerowidth",
+  "version": "0.2.0",
+  "description": "Checks the team's decisions before a choice and records decisions with ZeroWidth.",
+  "author": {
+    "name": "ZeroWidth, LLC",
+    "url": "https://zerowidth.ai"
+  },
+  "homepage": "https://zerowidth.ai",
+  "license": "MIT",
+  "keywords": [
+    "decisions",
+    "team",
+    "memory",
+    "mcp"
+  ]
+}
