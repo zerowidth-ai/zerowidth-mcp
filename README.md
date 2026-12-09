@@ -31,4 +31,4 @@ https://zerowidth.ai/support, or contact@zerowidth.ai.
 
 ## License
 
-MIT. See LICENSE.
+Apache-2.0. See LICENSE.
