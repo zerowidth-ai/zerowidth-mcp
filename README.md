@@ -6,9 +6,9 @@ This repository holds what connects an AI tool to ZeroWidth: the skill that tell
 
 ## What it does
 
-ZeroWidth keeps your team's decisions: what was chosen, why, what the team expected, and what happened after. Connect it to your AI tool and the tool can look up earlier decisions before a choice, and record a new one when your team agrees to it.
+Your team's decisions are kept in ZeroWidth: what was chosen, why, what the team expected, and what happened after. Connect ZeroWidth to your AI tool, and the tool can look up earlier decisions before a choice and save a new one when your team agrees on it.
 
-Before a choice, it brings back earlier decisions like this one and how they went. At the start of a task, it brings back who owns the things involved, what they connect to, and what is still open. After a choice, it records the decision with the reason and the number that should move, so the team can come back later and see whether the choice worked.
+Before a choice, your AI tool can bring up earlier decisions like this one and how they went. At the start of a task, the tool can bring up who owns the things involved, what they connect to, and what is still open. After a choice, the tool can save the decision with the reason and the number that should move, so the team can come back later and see whether the choice worked.
 
 ## Connect
 
